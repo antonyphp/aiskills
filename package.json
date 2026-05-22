@@ -52,12 +52,10 @@
     "simple-git": "^3.27.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.17",
-    "xdg-basedir": "^5.1.0"
+    "xdg-basedir": "^5.1.0",
+    "yaml": "^2.8.3"
   },
   "engines": {
     "node": ">=18"
-  },
-  "dependencies": {
-    "yaml": "^2.8.3"
   }
 }

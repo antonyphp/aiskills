@@ -5,8 +5,9 @@ import { a as Y, c as ve, i as Se, l as xe, n as M, o as be, r as Me, s as fe, t
 import "./_chunks/libs/@kwsites/file-exists.mjs";
 import "./_chunks/libs/@kwsites/promise-deferred.mjs";
 import { t as esm_default } from "./_chunks/libs/simple-git.mjs";
+import { t as require_dist } from "./_chunks/libs/yaml.mjs";
 import { t as xdgConfig } from "./_chunks/libs/xdg-basedir.mjs";
-import { t as require_dist } from "./_chunks/libs/@vercel/detect-agent.mjs";
+import { t as require_dist$1 } from "./_chunks/libs/@vercel/detect-agent.mjs";
 import { execSync, spawn, spawnSync } from "child_process";
 import { existsSync, readFileSync, readdirSync } from "fs";
 import { basename, dirname, isAbsolute, join, normalize, relative, resolve, sep } from "path";
@@ -16,7 +17,6 @@ import { stripVTControlCharacters } from "node:util";
 import * as readline from "readline";
 import { Writable } from "stream";
 import { access, cp, lstat, mkdir, mkdtemp, readFile, readdir, readlink, realpath, rm, stat, symlink, writeFile } from "fs/promises";
-import { parse } from "yaml";
 import { createHash } from "node:crypto";
 import { gunzipSync, inflateRawSync } from "node:zlib";
 import { createHash as createHash$1 } from "crypto";
@@ -612,6 +612,7 @@ async function cleanupTempDir(dir) {
 		force: true
 	});
 }
+var import_dist$1 = require_dist();
 function parseFrontmatter(raw) {
 	const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
 	if (!match) return {
@@ -619,7 +620,7 @@ function parseFrontmatter(raw) {
 		content: raw
 	};
 	return {
-		data: parse(match[1]) ?? {},
+		data: (0, import_dist$1.parse)(match[1]) ?? {},
 		content: match[2] ?? ""
 	};
 }
@@ -1997,7 +1998,7 @@ async function flushTelemetry(_timeoutMs = 5e3) {}
 async function fetchAuditData(_source, _skillSlugs, _timeoutMs = 3e3) {
 	return null;
 }
-var import_dist = require_dist();
+var import_dist = require_dist$1();
 let cachedResult = null;
 const agentNameToType = {
 	cursor: "cursor",
