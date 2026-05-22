@@ -1,0 +1,63 @@
+{
+  "name": "aiskills",
+  "version": "0.1.0",
+  "description": "Generic, auto-authenticated CLI for installing agent skills (forked from vercel-labs/skills).",
+  "type": "module",
+  "bin": {
+    "aiskills": "./bin/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "ThirdPartyNoticeText.txt"
+  ],
+  "scripts": {
+    "build": "obuild",
+    "dev": "node src/cli.ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.ts\"",
+    "test": "vitest",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "cli",
+    "agent-skills",
+    "skills",
+    "ai-agents",
+    "raicode",
+    "raiwork",
+    "claude-code",
+    "codex",
+    "cursor",
+    "windsurf"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antonyphp/aiskills.git"
+  },
+  "homepage": "https://github.com/antonyphp/aiskills#readme",
+  "bugs": {
+    "url": "https://github.com/antonyphp/aiskills/issues"
+  },
+  "author": "Antony Philip",
+  "license": "MIT",
+  "devDependencies": {
+    "@clack/prompts": "^0.11.0",
+    "@types/node": "^22.10.0",
+    "@vercel/detect-agent": "^1.2.1",
+    "obuild": "^0.4.22",
+    "picocolors": "^1.1.1",
+    "prettier": "^3.8.1",
+    "simple-git": "^3.27.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.17",
+    "xdg-basedir": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "yaml": "^2.8.3"
+  }
+}
